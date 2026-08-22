@@ -1,0 +1,30 @@
+{
+  "id": "kris-ui-hider",
+  "title": "Kris' UI Hider",
+  "description": "A module which hides bits of the UI.",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Kristoffer Thorsnaes"
+    }
+  ],
+  "scripts": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/main.css"
+  ],
+  "flags": {
+    "allowHookEval": true
+  },
+  "url": "https://github.com/archyarchyarchy/kris-ui-hider",
+  "manifest": "https://github.com/archyarchyarchy/kris-ui-hider/releases/latest/download/module.json",
+  "download": "https://github.com/archyarchyarchy/kris-ui-hider/releases/download/v0.0.1/module.zip",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "bugs": "https://github.com/archyarchyarchy/kris-ui-hider/issues"
+}
